@@ -1,0 +1,142 @@
+#tanitim {
+  display: flow-root;
+}
+#tanitim .journey-stage {
+  --arrow-inset: clamp(2px, 0.75vw, 16px);
+  --arrow-safe: calc(var(--arrow-inset) + 52px);
+  --copy-start: max(var(--arrow-safe), 7.75%, calc((100% - 1472px) / 2));
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+}
+#tanitim .journey-stage .viewport {
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: auto;
+}
+#tanitim .journey-stage .track {
+  height: auto;
+  align-items: stretch;
+}
+#tanitim .journey-stage .story-slide {
+  min-height: clamp(22.5rem, 36.28vw, 58rem);
+  height: auto;
+  align-items: center;
+}
+#tanitim .journey-stage .hero-copy {
+  box-sizing: border-box;
+  width: calc(47% - var(--copy-start) - 12px);
+  margin-inline-start: var(--copy-start);
+}
+#tanitim .journey-stage .hero-copy :is(.story-title, p) {
+  overflow-wrap: anywhere;
+}
+#tanitim .journey-stage .glass-controls {
+  inset: 0;
+  height: auto;
+  width: auto;
+  margin: 0;
+  padding: 0 var(--arrow-inset);
+  align-items: center;
+  justify-content: space-between;
+}
+#tanitim .journey-stage .glass-controls .round {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+}
+#tanitim .journey-stage .pcb-frame-hero {
+  top: 0;
+  bottom: 0;
+  left: 47%;
+  right: var(--arrow-safe);
+  width: auto;
+  height: auto;
+}
+#tanitim .journey-stage .pcb-note {
+  max-width: min(160px, 47%);
+  color: #202723;
+  background: #fcfcf8;
+  border-color: #a9aea5;
+  box-shadow: 0 2px 7px #1e27200b;
+}
+#tanitim .journey-stage .pcb-note span {
+  color: #384139;
+}
+#tanitim .journey-stage .pcb-leader polyline {
+  stroke: #28322c;
+  stroke-width: 1.25;
+  opacity: 1;
+  filter: drop-shadow(0 1px 0 #ffffffe0);
+}
+#tanitim > .slide-dock {
+  position: relative;
+  inset: auto;
+  transform: none;
+  width: fit-content;
+  max-width: calc(100% - 24px);
+  min-height: 44px;
+  margin: 0 max(var(--gutter), calc((100% - 1472px) / 2)) clamp(7px, 0.8vw, 13px) auto;
+  padding: 0 5px 0 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0 6px;
+  border-color: #cbcdc5;
+  background: #fafaf6;
+}
+#tanitim > .slide-dock .dots {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+#tanitim > .slide-dock .dots button {
+  width: 24px;
+  min-width: 24px;
+  height: 44px;
+}
+#tanitim > .slide-dock .playback {
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+}
+#tanitim > .slide-dock button:focus-visible,
+#tanitim .journey-stage .round:focus-visible {
+  outline: 2px solid #991932;
+  outline-offset: -3px;
+}
+@media (max-width: 700px) {
+  #tanitim .journey-stage {
+    --arrow-inset: 0px;
+    --arrow-safe: 44px;
+    --drawing-height: clamp(12.5rem, 56vw, 21rem);
+  }
+  #tanitim .journey-stage .story-slide {
+    min-height: 0;
+    padding-bottom: var(--drawing-height);
+    align-items: flex-start;
+  }
+  #tanitim .journey-stage .hero-copy {
+    width: 100%;
+    margin: 0;
+    padding: clamp(18px, 4.2vw, 26px) var(--gutter) 10px;
+  }
+  #tanitim .journey-stage .camera-studio {
+    top: auto;
+    bottom: 0;
+    height: var(--drawing-height);
+  }
+  #tanitim .journey-stage .pcb-frame-hero {
+    inset: auto var(--arrow-safe) 0;
+    width: auto;
+    height: var(--drawing-height);
+  }
+  #tanitim .journey-stage .glass-controls {
+    inset: auto 0 calc((var(--drawing-height) - 44px) / 2);
+    height: 44px;
+    padding: 0;
+  }
+  #tanitim > .slide-dock {
+    margin: 1px auto 7px;
+  }
+}

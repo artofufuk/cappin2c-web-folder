@@ -1,0 +1,301 @@
+#basvuru.admissions {
+  position: relative;
+  isolation: isolate;
+  background: #fbfbf8;
+  color: #252821;
+  overflow: clip;
+  padding: 0;
+}
+.admissions-backdrop {
+  position: absolute;
+  inset: 0 0 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+.admissions-backdrop img {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 65% 30%;
+  filter: grayscale(0.52) saturate(0.8);
+  opacity: 0;
+  transition: opacity 0.55s ease;
+}
+.admissions-backdrop img.is-current {
+  opacity: 1;
+}
+.admissions-backdrop:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      0deg,
+      #fafaf7 9%,
+      rgba(250, 250, 247, 0.98) 33%,
+      rgba(250, 250, 247, 0.62) 68%,
+      rgba(252, 252, 249, 0.64)
+    ),
+    linear-gradient(
+      90deg,
+      rgba(252, 252, 249, 0.97) 1%,
+      rgba(252, 252, 249, 0.87) 35%,
+      rgba(252, 252, 249, 0.28) 70%,
+      rgba(252, 252, 249, 0.12)
+    );
+}
+.admissions-content {
+  position: relative;
+}
+.admissions-intro {
+  position: relative;
+  padding: clamp(50px, 6.5vw, 104px) 0 clamp(39px, 4.9vw, 80px);
+}
+#basvuru .admissions-intro h2 {
+  color: #262923;
+  font: 450 clamp(3.1rem, 5.8vw, 6.55rem)/0.94 var(--display);
+  letter-spacing: -0.042em;
+}
+.admissions-intro h2 strong {
+  font-weight: 690;
+}
+.admissions-intro > p {
+  max-width: 36ch;
+  color: #41463d;
+  font-size: clamp(1rem, 1.22vw, 1.25rem);
+  line-height: 1.5;
+  margin-top: clamp(16px, 1.7vw, 26px);
+}
+#basvuru .admissions-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 47px;
+  margin: 19px 0 0;
+  padding: 11px 18px 11px 21px;
+  color: white;
+  border: 0;
+  border-radius: 99px;
+  font:
+    600 1rem/1.2 Uderfrkyte,
+    Arial,
+    sans-serif;
+}
+.admissions-action svg,
+.admissions-prep svg {
+  width: 13px;
+  height: 13px;
+  fill: currentColor;
+  flex: none;
+}
+.admissions-intro .admissions-period {
+  margin: 9px 0 0;
+  font-size: 0.865rem;
+  color: #4d5149;
+}
+.admissions-play {
+  position: absolute;
+  right: 0;
+  bottom: 27px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #979d9480;
+  background: #ffffffa6;
+  backdrop-filter: blur(9px);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #353a33;
+}
+.admissions-play svg {
+  width: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.admissions-play[aria-pressed='true'] .admissions-paused,
+.admissions-play[aria-pressed='false'] .admissions-playing {
+  display: none;
+}
+.admissions-guide {
+  padding: clamp(28px, 3.5vw, 58px) 0 clamp(52px, 7vw, 110px);
+  border-top: 1px solid #b6b9b1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.38fr) minmax(0, 0.62fr);
+  gap: clamp(50px, 9vw, 154px);
+}
+#basvuru .admissions-guide h3 {
+  margin: 0 0 15px;
+  color: #30342c;
+  font: 620 clamp(1.22rem, 1.7vw, 1.85rem)/1.16 var(--display);
+  letter-spacing: -0.022em;
+}
+.admissions-faq details {
+  border-bottom: 1px solid #d5d7cf;
+}
+.admissions-faq summary {
+  min-height: 54px;
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  list-style: none;
+  color: #31352d;
+  font:
+    550 clamp(1rem, 1.28vw, 1.2rem)/1.35 Uderfrkyte,
+    Arial,
+    sans-serif;
+}
+.admissions-faq summary::-webkit-details-marker {
+  display: none;
+}
+.admissions-faq summary:after {
+  content: '';
+  display: block;
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  background:
+    linear-gradient(currentColor, currentColor) center/11px 1.3px no-repeat,
+    linear-gradient(currentColor, currentColor) center/1.3px 11px no-repeat;
+  color: #94213b;
+}
+.admissions-faq details[open] summary:after {
+  background-size:
+    11px 1.3px,
+    0 0;
+}
+.admissions-faq details p,
+.admissions-prep p {
+  font-size: clamp(0.96rem, 1.05vw, 1.07rem);
+  line-height: 1.55;
+  color: #50554c;
+}
+.admissions-faq details p {
+  max-width: 60ch;
+  padding: 0 22px 16px 0;
+}
+.admissions-faq details p a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: #8d2034;
+}
+.admissions-prep p {
+  margin-bottom: 15px;
+  max-width: 34ch;
+}
+.admissions-prep > a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 11px;
+  padding: 11px 0;
+  min-height: 44px;
+  border-bottom: 1px solid #d5d7cf;
+  font-weight: 600;
+  color: #33372e;
+}
+.admissions-prep > a:hover,
+.admissions-faq summary:hover {
+  color: #9d1935;
+}
+.admissions :is(a, summary, button):focus-visible {
+  outline: 2px solid #a31c37;
+  outline-offset: 3px;
+}
+@media (max-width: 740px) {
+  .admissions-guide {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .admissions-backdrop:after {
+    background:
+      linear-gradient(
+        0deg,
+        #fafaf7 17%,
+        rgba(250, 250, 247, 0.98) 53%,
+        rgba(252, 252, 249, 0.63) 78%,
+        rgba(252, 252, 249, 0.74)
+      ),
+      linear-gradient(
+        90deg,
+        rgba(252, 252, 249, 0.84),
+        rgba(252, 252, 249, 0.48) 64%,
+        rgba(252, 252, 249, 0)
+      );
+  }
+  .admissions-backdrop img {
+    height: 78%;
+    object-position: 60% top;
+  }
+  .admissions-prep p {
+    max-width: 48ch;
+  }
+  .admissions-play {
+    bottom: 16px;
+  }
+  .admissions-intro {
+    padding: 44px 0 46px;
+  }
+  .admissions-faq summary {
+    min-height: 48px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .admissions-backdrop img {
+    transition: none;
+  }
+}
+#basvuru .admissions-backdrop img {
+  height: clamp(430px, 51vw, 880px);
+  object-position: center 41%;
+}
+#basvuru .admissions-backdrop:after {
+  background:
+    linear-gradient(
+      0deg,
+      #fafaf7 7%,
+      #fafaf7 37%,
+      rgba(250, 250, 247, 0.76) 56%,
+      rgba(250, 250, 247, 0.27) 80%,
+      rgba(250, 250, 247, 0.38)
+    ),
+    linear-gradient(
+      90deg,
+      rgba(250, 250, 247, 0.98) 0%,
+      rgba(250, 250, 247, 0.9) 27%,
+      rgba(250, 250, 247, 0.5) 52%,
+      rgba(250, 250, 247, 0.1) 80%
+    );
+}
+@media (max-width: 740px) {
+  #basvuru .admissions-backdrop img {
+    height: clamp(395px, 93vw, 570px);
+    object-position: 63% 30%;
+  }
+  #basvuru .admissions-backdrop:after {
+    background:
+      linear-gradient(
+        0deg,
+        #fafaf7 0%,
+        #fafaf7 59%,
+        rgba(250, 250, 247, 0.75) 72%,
+        rgba(250, 250, 247, 0.28) 94%
+      ),
+      linear-gradient(
+        90deg,
+        rgba(250, 250, 247, 0.94) 1%,
+        rgba(250, 250, 247, 0.71) 53%,
+        rgba(250, 250, 247, 0.32)
+      );
+  }
+}

@@ -1,0 +1,188 @@
+@media (hover: hover), (pointer: coarse) {
+  #tanitim .hero-buttons .primary,
+  #basvuru .admissions-action {
+    background-color: #a71937;
+    background-image: linear-gradient(105deg, #282c27 0%, #282c27 50%, #a71937 50%, #a71937 100%);
+    background-size: 230% 100%;
+    background-position: 100% 0;
+    background-repeat: no-repeat;
+    transition:
+      background-position 0.35s cubic-bezier(0.33, 0.9, 0.35, 1),
+      box-shadow 0.2s;
+  }
+  #tanitim .hero-buttons .primary:is(:hover, :focus-visible),
+  #basvuru .admissions-action:is(:hover, :focus-visible) {
+    background-position: 0 0;
+    color: #fff;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #tanitim .hero-buttons .primary,
+  #basvuru .admissions-action {
+    transition: none;
+  }
+}
+#basvuru .admissions-action {
+  background-color: #a71937;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .catalog-lift {
+    transition: transform 0.6s cubic-bezier(0.21, 0.76, 0.26, 1);
+  }
+  .catalog-lift.waiting {
+    transform: translateY(clamp(22px, 3.2vw, 44px));
+  }
+}
+.ui-icon {
+  display: inline-block;
+  width: 1.15em;
+  height: 1.15em;
+  flex: none;
+  vertical-align: middle;
+  pointer-events: none;
+}
+#tanitim .hero-name:before {
+  content: none;
+  display: none;
+}
+#tanitim .hero-name .ui-icon {
+  width: 17px;
+  height: 17px;
+  color: #a71d39;
+}
+.chapter-index {
+  --stop-edge: #697782;
+  --stop-paper: #fbfcfd;
+  --stop-active: #b11336;
+  position: fixed;
+  z-index: 18;
+  left: clamp(3px, 1vw, 15px);
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  justify-items: center;
+  isolation: isolate;
+  padding: 4px 0;
+  margin: 0;
+  border: 0;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #f6f8fa55, #fcfcfbc9 43%, #fcfcfbc9 57%, #f6f8fa55);
+  box-shadow: none;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+.chapter-index.on-cover {
+  visibility: hidden;
+  pointer-events: none;
+}
+.chapter-index:before {
+  position: absolute;
+  content: '';
+  inset: 26px auto;
+  width: 1px;
+  z-index: -1;
+  background: #89949b88;
+}
+.chapter-index a {
+  display: grid;
+  place-items: center;
+  position: relative;
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  outline-offset: -3px;
+}
+.chapter-index a:before,
+.chapter-index a:after {
+  content: '';
+  position: absolute;
+  inset: auto;
+  width: 12px;
+  height: 11px;
+  border: none;
+  border-radius: 0;
+  background: var(--stop-edge);
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+  transform: none;
+  scale: 1;
+  transition: background-color 0.16s ease;
+}
+.chapter-index a:after {
+  width: 9px;
+  height: 8px;
+  background: var(--stop-paper);
+}
+.chapter-index a[aria-current='location']:before {
+  width: 16px;
+  height: 14px;
+  border: none;
+  background: var(--stop-active);
+  transform: none;
+  scale: 1;
+}
+.chapter-index a[aria-current='location']:after {
+  width: 5px;
+  height: 4.5px;
+  background: #fff;
+}
+.chapter-index a span {
+  position: absolute;
+  left: calc(100% + 2px);
+  top: 50%;
+  z-index: 1;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translate(-3px, -50%);
+  padding: 6px 11px;
+  border-radius: 4px;
+  background: #17283e;
+  color: #fff;
+  font: inherit;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  transition:
+    opacity 0.16s ease,
+    transform 0.16s ease;
+}
+.chapter-index a:focus-visible {
+  outline: 2px solid var(--stop-active);
+}
+.chapter-index a:is(:hover, :focus-visible) span {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(0, -50%);
+}
+.chapter-index a:is(:hover, :focus-visible):before {
+  background: var(--stop-active);
+}
+@media (max-width: 1139px), (max-height: 480px) {
+  .chapter-index {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .chapter-index *,
+  .chapter-index *:before,
+  .chapter-index *:after {
+    transition: none !important;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .arch-catalog .photo-edition {
+      animation: show-edition linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 80%;
+    }
+    @keyframes show-edition {
+      from {
+        transform: translateY(clamp(18px, 2.7vw, 38px));
+      }
+      to {
+        transform: none;
+      }
+    }
+  }
+}
