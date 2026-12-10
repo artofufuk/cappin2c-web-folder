@@ -1,0 +1,1868 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f7f7f3" />
+    <title>CAPPIN2C | Kapadokya Uluslararası Kuluçka Merkezi</title>
+    <meta
+      name="description"
+      content="Teknoloji tabanlı iş fikrini Kapadokya Teknopark’ta eğitim, mentorluk ve prototipleme desteğiyle geliştir. Programı, koşulları ve başvuru adımlarını keşfet."
+    />
+    <link
+      rel="preload"
+      as="font"
+      href="assets/fonts/uderfrkyte-sans.woff2"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preload" as="image" href="assets/images/journey/asama-1.webp" />
+    <link rel="icon" href="assets/brand/favicon.png" />
+    <link rel="stylesheet" href="assets/styles/site.css" />
+    <link rel="stylesheet" href="assets/styles/navigation.css" />
+    <link rel="stylesheet" href="assets/styles/journey.css" />
+    <link rel="stylesheet" href="assets/styles/program.css" />
+    <link rel="stylesheet" href="assets/styles/catalogues.css" />
+    <link rel="stylesheet" href="assets/styles/admission.css" />
+    <link rel="stylesheet" href="assets/styles/contact.css" />
+    <link rel="stylesheet" href="assets/styles/controls.css" />
+    <script defer src="assets/vendor/embla/embla-carousel.umd.js"></script>
+    <script defer src="assets/scripts/circuit-board.js"></script>
+    <script defer src="assets/scripts/journey.js"></script>
+    <script defer src="assets/scripts/program.js"></script>
+    <script defer src="assets/scripts/navigation.js"></script>
+    <script defer src="assets/scripts/catalogues.js"></script>
+    <script defer src="assets/scripts/admission.js"></script>
+    <script defer src="assets/scripts/map.js"></script>
+  </head>
+  <body id="ust">
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+      focusable="false"
+      width="0"
+      height="0"
+      style="position: absolute; pointer-events: none"
+    >
+      <defs>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M4 12h16m-6-6 6 6-6 6" />
+          </g>
+        </symbol>
+        <symbol id="icon-arrow-up" viewBox="0 0 24 24">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 20V4m-6 6 6-6 6 6" />
+          </g>
+        </symbol>
+
+        <symbol id="icon-arrow-out" viewBox="0 0 24 24">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5.5 18.5 18.5 5.5m-9 0h9v9" />
+          </g>
+        </symbol>
+
+        <symbol id="icon-info" viewBox="0 0 24 24">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="12" cy="12" r="8.5" />
+            <path d="M12 11v5m0-8.4v.1" />
+          </g>
+        </symbol>
+
+        <symbol id="icon-section-start" viewBox="0 0 24 24">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m4 10.6 15.4-6-6 15.4-2.6-6.8L4 10.6Z" />
+          </g>
+        </symbol>
+        <symbol id="icon-section-criteria" viewBox="0 0 24 24">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect x="4.3" y="4.3" width="15.4" height="15.4" rx="2" />
+            <path d="m8 12 2.8 2.8 5.5-5.6" />
+          </g>
+        </symbol>
+        <symbol id="icon-section-program" viewBox="0 0 24 24">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M12 6.5c-2.5-1.9-5.4-2.4-8.5-1.8v13.1c3.3-.7 5.7-.2 8.5 1.5m0-12.8c2.5-1.9 5.4-2.4 8.5-1.8v13.1c-3.3-.7-5.7-.2-8.5 1.5V6.5Z"
+            />
+          </g>
+        </symbol>
+        <symbol id="icon-section-team" viewBox="0 0 24 24">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="9" cy="8" r="3" />
+            <path
+              d="M3.5 19v-1.6A4.4 4.4 0 0 1 8 13h2a4.4 4.4 0 0 1 4.5 4.4V19m.8-13.6a2.8 2.8 0 0 1 0 5.5m1.4 2.6a4 4 0 0 1 3.8 4V19"
+            />
+          </g>
+        </symbol>
+        <symbol id="icon-plus" viewBox="0 0 24 24">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 12h14m-7-7v14" />
+          </g>
+        </symbol>
+        <symbol id="icon-minus" viewBox="0 0 24 24">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 12h14" />
+          </g>
+        </symbol>
+        <symbol id="icon-center" viewBox="0 0 24 24">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="12" cy="12" r="6.8" />
+            <path d="M12 2.5v4m0 11v4m-9.5-9.5h4m11 0h4" />
+            <circle cx="12" cy="12" r="1.2" />
+          </g>
+        </symbol>
+        <symbol id="icon-expand" viewBox="0 0 24 24">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5" />
+          </g>
+        </symbol>
+        <symbol id="icon-close" viewBox="0 0 24 24">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m6 6 12 12M18 6 6 18" />
+          </g>
+        </symbol>
+        <symbol id="icon-play" viewBox="0 0 24 24">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M8 4.5 19 12 8 19.5v-15Z" />
+          </g>
+        </symbol>
+        <symbol id="icon-pause" viewBox="0 0 24 24">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M8 5v14m8-14v14" />
+          </g>
+        </symbol>
+        <symbol id="icon-previous" viewBox="0 0 24 24">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m14.5 5-7 7 7 7" />
+          </g>
+        </symbol>
+        <symbol id="icon-next" viewBox="0 0 24 24">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m9.5 5 7 7-7 7" />
+          </g>
+        </symbol>
+        <symbol id="icon-menu" viewBox="0 0 24 24">
+          <g
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M3.5 7.5h17m-17 9h17" />
+          </g>
+        </symbol>
+      </defs>
+    </svg>
+    <a class="skip" href="#icerik">İçeriğe geç</a>
+    <header class="site-nav">
+      <div class="site-nav__inner">
+        <a class="site-logo" href="#tanitim" aria-label="CAPPIN2C ana sayfa">
+          <img src="assets/brand/cappin2c-renkli.png" width="399" height="97" alt="CAPPIN2C" />
+        </a>
+        <div class="site-nav__slot">
+          <nav id="navlinks" aria-label="Ana gezinme">
+            <a href="#program">Program</a>
+            <a href="#merkez">Merkez</a>
+            <a href="#ekip">Ekip</a>
+            <a href="#basvuru">Koşullar</a>
+            <a href="#iletisim">İletişim</a>
+          </nav>
+        </div>
+        <div class="site-nav__tools">
+          <button
+            type="button"
+            class="menu-trigger"
+            aria-label="Sayfa menüsünü aç"
+            aria-haspopup="dialog"
+            aria-controls="site-drawer"
+            aria-expanded="false"
+          >
+            <svg class="ui-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+              <use href="#icon-menu" /></svg
+            ><span>Menü</span>
+          </button>
+          <a href="https://forms.gle/CEditrhLWTi4bvMF7" class="nav-apply">Başvuru yap</a>
+        </div>
+      </div>
+      <dialog id="site-drawer" class="menu-drawer" aria-labelledby="site-drawer-title">
+        <div class="menu-drawer__layout">
+          <div class="menu-drawer__top">
+            <h2 id="site-drawer-title">SAYFA MENÜSÜ</h2>
+            <button type="button" class="menu-trigger-close" aria-label="Menüyü kapat" autofocus>
+              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <use href="#icon-close" />
+              </svg>
+            </button>
+          </div>
+          <div class="menu-drawer__slot"></div>
+          <a href="https://forms.gle/CEditrhLWTi4bvMF7" class="nav-apply">Başvuru yap</a>
+        </div>
+      </dialog>
+    </header>
+    <nav class="chapter-index" aria-label="Sayfa bölümleri">
+      <a href="#tanitim" aria-label="Tanıtım"><span>Tanıtım</span></a
+      ><a href="#program" aria-label="Program"><span>Program</span></a
+      ><a href="#merkez" aria-label="Çalışma alanları"><span>Çalışma alanları</span></a
+      ><a href="#ekip" aria-label="Ekip"><span>Ekip</span></a
+      ><a href="#basvuru" aria-label="Başvuru"><span>Başvuru</span></a
+      ><a href="#iletisim" aria-label="Konum"><span>Konum</span></a>
+    </nav>
+    <main id="icerik">
+      <section
+        id="tanitim"
+        class="slider"
+        aria-label="Merkez tanıtımı"
+        aria-roledescription="slayt gösterisi"
+      >
+        <div class="journey-stage">
+          <div class="camera-studio" aria-hidden="true">
+            <div class="lens-field">
+              <i class="distant-cell deep-one"
+                ><svg aria-hidden="true" focusable="false" viewBox="0 0 48 44">
+                  <path
+                    fill="currentColor"
+                    opacity=".62"
+                    fill-rule="evenodd"
+                    d="M4 18 18 4l23 4 4 17-15 13-22-4zM11 19l3 10 15 3 10-9-3-11-15-2z"
+                  />
+                  <path
+                    fill="currentColor"
+                    opacity=".94"
+                    d="m8 34 22 4 15-13-1 4-14 13-22-4zm3-15 10-9 15 2 1 4-15-3-10 10z"
+                  /></svg></i
+              ><i class="distant-cell deep-two"
+                ><svg aria-hidden="true" focusable="false" viewBox="0 0 48 44">
+                  <path
+                    fill="currentColor"
+                    opacity=".62"
+                    fill-rule="evenodd"
+                    d="M4 18 18 4l23 4 4 17-15 13-22-4zM11 19l3 10 15 3 10-9-3-11-15-2z"
+                  />
+                  <path
+                    fill="currentColor"
+                    opacity=".94"
+                    d="m8 34 22 4 15-13-1 4-14 13-22-4zm3-15 10-9 15 2 1 4-15-3-10 10z"
+                  /></svg></i
+              ><i class="distant-cell deep-three"
+                ><svg aria-hidden="true" focusable="false" viewBox="0 0 48 44">
+                  <path
+                    fill="currentColor"
+                    opacity=".62"
+                    fill-rule="evenodd"
+                    d="M4 18 18 4l23 4 4 17-15 13-22-4zM11 19l3 10 15 3 10-9-3-11-15-2z"
+                  />
+                  <path
+                    fill="currentColor"
+                    opacity=".94"
+                    d="m8 34 22 4 15-13-1 4-14 13-22-4zm3-15 10-9 15 2 1 4-15-3-10 10z"
+                  /></svg
+              ></i>
+            </div>
+            <div class="camera-shot is-current">
+              <img
+                class="material"
+                src="assets/images/journey/asama-1.webp"
+                width="1960"
+                height="711"
+                fetchpriority="high"
+                alt=""
+              />
+            </div>
+            <div class="camera-shot">
+              <img
+                class="material"
+                src="assets/images/journey/asama-2.webp"
+                width="1960"
+                height="711"
+                decoding="async"
+                alt=""
+              />
+            </div>
+            <div class="camera-shot">
+              <img
+                class="material"
+                src="assets/images/journey/asama-3.webp"
+                width="1960"
+                height="711"
+                decoding="async"
+                alt=""
+              />
+            </div>
+            <div class="camera-shot">
+              <img
+                class="material"
+                src="assets/images/journey/asama-4.webp"
+                width="1960"
+                height="711"
+                decoding="async"
+                alt=""
+              />
+            </div>
+            <div class="camera-shot">
+              <img
+                class="material"
+                src="assets/images/journey/asama-5.webp"
+                width="1960"
+                height="711"
+                decoding="async"
+                alt=""
+              />
+            </div>
+            <div class="camera-shot">
+              <img
+                class="material"
+                src="assets/images/journey/asama-6.webp"
+                width="1960"
+                height="711"
+                decoding="async"
+                alt=""
+              />
+            </div>
+          </div>
+          <div
+            class="viewport"
+            tabindex="0"
+            aria-label="Tanıtımları sağ ve sol ok tuşlarıyla gezebilirsin."
+          >
+            <div class="track">
+              <article class="slide story-slide" aria-label="1 / 6">
+                <div class="hero-copy">
+                  <span class="hero-name"
+                    ><svg class="ui-icon journey-mark" aria-hidden="true" viewBox="0 0 24 24">
+                      <use href="#icon-section-start" /></svg
+                    >Kapadokya Uluslararası Kuluçka Merkezi</span
+                  >
+                  <h1 class="story-title">
+                    <span class="readout">FİKİRDEN<br /><strong>GİRİŞİME.</strong></span>
+                  </h1>
+                  <p>
+                    Teknoloji fikrini Kapadokya Teknopark’ta geliştir. Mentorlarla çalış, atölyede
+                    ilk ürününü dene ve yatırımcı sunumuna hazırlan.
+                  </p>
+                  <div class="hero-buttons">
+                    <a class="button primary" href="#program">Programı keşfet</a
+                    ><a class="quiet-link" href="#basvuru">Nasıl başvurulur?</a>
+                  </div>
+                </div>
+              </article>
+              <article class="slide story-slide" aria-label="2 / 6">
+                <div class="hero-copy">
+                  <span class="hero-name"
+                    ><svg class="ui-icon journey-mark" aria-hidden="true" viewBox="0 0 24 24">
+                      <use href="#icon-section-criteria" /></svg
+                    >Başvuru</span
+                  >
+                  <h2 class="story-title">
+                    <span class="readout">FİKRİNİ<br /><strong>ANLAT.</strong></span>
+                  </h2>
+                  <p>
+                    Neyi değiştirmek istiyorsun? Çözmek istediğin sorunu, bu sorunla kimlerin
+                    karşılaştığını ve ilk çözüm önerini başvurunda anlat.
+                  </p>
+                  <div class="hero-buttons">
+                    <a class="button primary" href="#basvuru">Başvuru koşulları</a>
+                  </div>
+                </div>
+              </article>
+              <article class="slide story-slide" aria-label="3 / 6">
+                <div class="hero-copy">
+                  <span class="hero-name"
+                    ><svg class="ui-icon journey-mark" aria-hidden="true" viewBox="0 0 24 24">
+                      <use href="#icon-info" /></svg
+                    >İnceleme</span
+                  >
+                  <h2 class="story-title">
+                    <span class="readout">ÇÖZÜMÜNÜ<br /><strong>GÖSTER.</strong></span>
+                  </h2>
+                  <p>
+                    Fikrini jüriyle paylaş. Önerinin hangi ihtiyaca karşılık geldiğini ve ekibinle
+                    onu nasıl hayata geçireceğini göster.
+                  </p>
+                  <div class="hero-buttons">
+                    <a class="button primary" href="#asama-inceleme">İnceleme aşaması</a>
+                  </div>
+                </div>
+              </article>
+              <article class="slide story-slide" aria-label="4 / 6">
+                <div class="hero-copy">
+                  <span class="hero-name"
+                    ><svg class="ui-icon journey-mark" aria-hidden="true" viewBox="0 0 24 24">
+                      <use href="#icon-section-program" /></svg
+                    >Eğitim</span
+                  >
+                  <h2 class="story-title">
+                    <span class="readout">İŞ MODELİNİ<br /><strong>KUR.</strong></span>
+                  </h2>
+                  <p>
+                    İlk müşterin kim? Eğitimlerde sunduğun değeri tarif et, pazarını araştır ve
+                    fikrinin nasıl gelir getireceğini çalış.
+                  </p>
+                  <div class="hero-buttons">
+                    <a class="button primary" href="#ekip">Eğitmenlerle tanış</a>
+                  </div>
+                </div>
+              </article>
+              <article class="slide story-slide" aria-label="5 / 6">
+                <div class="hero-copy">
+                  <span class="hero-name"
+                    ><svg class="ui-icon journey-mark" aria-hidden="true" viewBox="0 0 24 24">
+                      <use href="#icon-section-team" /></svg
+                    >Geliştirme</span
+                  >
+                  <h2 class="story-title">
+                    <span class="readout">PROTOTİPİNİ<br /><strong>DENE.</strong></span>
+                  </h2>
+                  <p>
+                    İlk sürümü atölyede hazırla. Kullanıcıların nasıl deneyimlediğini gözlemle,
+                    öğrendiklerini mentorunla ürüne yansıt.
+                  </p>
+                  <div class="hero-buttons">
+                    <a class="button primary" href="#merkez">Çalışma alanlarını gör</a>
+                  </div>
+                </div>
+              </article>
+              <article class="slide story-slide" aria-label="6 / 6">
+                <div class="hero-copy">
+                  <span class="hero-name"
+                    ><svg class="ui-icon journey-mark" aria-hidden="true" viewBox="0 0 24 24">
+                      <use href="#icon-arrow-out" /></svg
+                    >Sunum</span
+                  >
+                  <h2 class="story-title">
+                    <span class="readout">GİRİŞİMİNİ<br /><strong>SUN.</strong></span>
+                  </h2>
+                  <p>
+                    Çözdüğün sorunu, ilk denemelerinden öğrendiklerini ve büyüme planını bir araya
+                    getir. Girişimini yatırımcıya anlatmaya hazırlan.
+                  </p>
+                  <div class="hero-buttons">
+                    <a class="button primary" href="#asama-sunum">Sunum aşaması</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="glass-controls">
+            <button class="round prev" aria-label="Önceki slayt">
+              <svg
+                class="ui-icon arrow-hair"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <use href="#icon-previous" />
+              </svg></button
+            ><button class="round next" aria-label="Sonraki slayt">
+              <svg
+                class="ui-icon arrow-hair"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <use href="#icon-next" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="slide-dock" role="group" aria-label="Slayt denetimleri">
+          <span class="journey-count" aria-hidden="true"><b>01</b> / 06</span>
+          <div class="dots" aria-label="Slayt seçimi">
+            <button
+              data-slide="0"
+              aria-label="1. slayt, FİKİRDEN GİRİŞİME."
+              aria-current="true"
+            ></button
+            ><button
+              data-slide="1"
+              aria-label="2. slayt, FİKRİNİ ANLAT."
+              aria-current="false"
+            ></button
+            ><button
+              data-slide="2"
+              aria-label="3. slayt, ÇÖZÜMÜNÜ GÖSTER."
+              aria-current="false"
+            ></button
+            ><button
+              data-slide="3"
+              aria-label="4. slayt, İŞ MODELİNİ KUR."
+              aria-current="false"
+            ></button
+            ><button
+              data-slide="4"
+              aria-label="5. slayt, PROTOTİPİNİ DENE."
+              aria-current="false"
+            ></button
+            ><button
+              data-slide="5"
+              aria-label="6. slayt, GİRİŞİMİNİ SUN."
+              aria-current="false"
+            ></button>
+          </div>
+          <button class="playback" aria-label="Slaytları otomatik oynat" aria-pressed="false">
+            <svg class="ui-icon ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <use href="#icon-play" /></svg
+            ><svg class="ui-icon ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <use href="#icon-pause" />
+            </svg>
+          </button>
+        </div>
+        <span class="sr" id="slide-status" aria-live="polite"></span>
+      </section>
+
+      <section id="program" class="nest-program" aria-labelledby="journey-heading">
+        <div class="wrap">
+          <header class="nest-intro">
+            <h2 id="journey-heading">KULUÇKA PROGRAMI</h2>
+            <p>
+              Yaklaşık altı ay süren program ücretsiz. Eğitimlere ve mentorluk görüşmelerine
+              merkezden veya uzaktan katılabilirsin.
+            </p>
+          </header>
+          <div class="nest-stage-picker" role="group" aria-label="Petekte gösterilecek aşama">
+            <button type="button" data-choice="0" aria-controls="step-detail" aria-pressed="true">
+              BAŞVURU
+            </button>
+            <button type="button" data-choice="1" aria-controls="step-detail" aria-pressed="false">
+              İNCELEME
+            </button>
+            <button type="button" data-choice="2" aria-controls="step-detail" aria-pressed="false">
+              EĞİTİM
+            </button>
+            <button type="button" data-choice="3" aria-controls="step-detail" aria-pressed="false">
+              GELİŞTİRME
+            </button>
+            <button type="button" data-choice="4" aria-controls="step-detail" aria-pressed="false">
+              SUNUM
+            </button>
+          </div>
+          <div class="nest-bench">
+            <div
+              class="nest-model"
+              role="group"
+              aria-label="Programın beş aşaması. Ayrıntı için bir hücre seç."
+            >
+              <span class="nest-view is-active" data-look="0" aria-hidden="true"
+                ><img
+                  class="nest-named"
+                  src="assets/images/program/yazi-1.webp"
+                  width="1440"
+                  height="830"
+                  alt=""
+                  loading="lazy"
+                  decoding="async" /><img
+                  class="nest-numbered"
+                  src="assets/images/program/numara-1.webp"
+                  width="1440"
+                  height="830"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <span class="nest-view" data-look="1" aria-hidden="true"
+                ><img
+                  class="nest-named"
+                  src="assets/images/program/yazi-2.webp"
+                  width="1440"
+                  height="830"
+                  alt=""
+                  loading="lazy"
+                  decoding="async" /><img
+                  class="nest-numbered"
+                  src="assets/images/program/numara-2.webp"
+                  width="1440"
+                  height="830"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <span class="nest-view" data-look="2" aria-hidden="true"
+                ><img
+                  class="nest-named"
+                  src="assets/images/program/yazi-3.webp"
+                  width="1440"
+                  height="830"
+                  alt=""
+                  loading="lazy"
+                  decoding="async" /><img
+                  class="nest-numbered"
+                  src="assets/images/program/numara-3.webp"
+                  width="1440"
+                  height="830"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <span class="nest-view" data-look="3" aria-hidden="true"
+                ><img
+                  class="nest-named"
+                  src="assets/images/program/yazi-4.webp"
+                  width="1440"
+                  height="830"
+                  alt=""
+                  loading="lazy"
+                  decoding="async" /><img
+                  class="nest-numbered"
+                  src="assets/images/program/numara-4.webp"
+                  width="1440"
+                  height="830"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <span class="nest-view" data-look="4" aria-hidden="true"
+                ><img
+                  class="nest-named"
+                  src="assets/images/program/yazi-5.webp"
+                  width="1440"
+                  height="830"
+                  alt=""
+                  loading="lazy"
+                  decoding="async" /><img
+                  class="nest-numbered"
+                  src="assets/images/program/numara-5.webp"
+                  width="1440"
+                  height="830"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <button
+                type="button"
+                class="stage"
+                data-step="0"
+                style="
+                  --x: 8.3821%;
+                  --y: 47.2388%;
+                  --w: 29.1746%;
+                  --h: 36.6378%;
+                  --face: polygon(
+                    44.2645% 0%,
+                    94.2645% 20.4368%,
+                    100% 70.4365%,
+                    55.7355% 100%,
+                    5.7355% 79.5635%,
+                    0% 29.5635%
+                  );
+                "
+                aria-label="1. aşama, BAŞVURU"
+                aria-controls="step-detail"
+                aria-pressed="true"
+              >
+                <svg
+                  class="nest-focus"
+                  viewBox="0 0 100 100"
+                  preserveAspectRatio="none"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <polygon
+                    points="44.2645,0.0000 94.2645,20.4368 100.0000,70.4365 55.7355,100.0000 5.7355,79.5635 0.0000,29.5635"
+                  />
+                </svg>
+              </button>
+              <i
+                class="nest-pin"
+                data-pin="0"
+                aria-hidden="true"
+                style="left: 24.5007%; top: 76.5137%"
+              ></i>
+              <button
+                type="button"
+                class="stage"
+                data-step="1"
+                id="asama-inceleme"
+                style="
+                  --x: 20.0184%;
+                  --y: 17.0626%;
+                  --w: 29.1746%;
+                  --h: 36.6378%;
+                  --face: polygon(
+                    44.2645% 0%,
+                    94.2645% 20.4365%,
+                    100% 70.4365%,
+                    55.7355% 100%,
+                    5.7355% 79.5632%,
+                    0% 29.5635%
+                  );
+                "
+                aria-label="2. aşama, İNCELEME"
+                aria-controls="step-detail"
+                aria-pressed="false"
+              >
+                <svg
+                  class="nest-focus"
+                  viewBox="0 0 100 100"
+                  preserveAspectRatio="none"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <polygon
+                    points="44.2645,0.0000 94.2645,20.4365 100.0000,70.4365 55.7355,100.0000 5.7355,79.5632 0.0000,29.5635"
+                  />
+                </svg>
+              </button>
+              <i
+                class="nest-pin"
+                data-pin="1"
+                aria-hidden="true"
+                style="left: 33.0744%; top: 12.8097%"
+              ></i>
+              <button
+                type="button"
+                class="stage"
+                data-step="2"
+                style="
+                  --x: 36.8513%;
+                  --y: 43.7773%;
+                  --w: 29.1747%;
+                  --h: 36.6378%;
+                  --face: polygon(
+                    44.2644% 0%,
+                    94.2646% 20.4365%,
+                    100% 70.4365%,
+                    55.7356% 100%,
+                    5.7358% 79.5632%,
+                    0% 29.5635%
+                  );
+                "
+                aria-label="3. aşama, EĞİTİM"
+                aria-controls="step-detail"
+                aria-pressed="false"
+              >
+                <svg
+                  class="nest-focus"
+                  viewBox="0 0 100 100"
+                  preserveAspectRatio="none"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <polygon
+                    points="44.2644,0.0000 94.2646,20.4365 100.0000,70.4365 55.7356,100.0000 5.7358,79.5632 0.0000,29.5635"
+                  />
+                </svg>
+              </button>
+              <i
+                class="nest-pin"
+                data-pin="2"
+                aria-hidden="true"
+                style="left: 52.97%; top: 73.0522%"
+              ></i>
+              <button
+                type="button"
+                class="stage"
+                data-step="3"
+                id="prototipleme"
+                style="
+                  --x: 48.4876%;
+                  --y: 13.601%;
+                  --w: 29.1747%;
+                  --h: 36.6378%;
+                  --face: polygon(
+                    44.2644% 0%,
+                    94.2646% 20.4365%,
+                    100% 70.4365%,
+                    55.7356% 100%,
+                    5.7358% 79.5635%,
+                    0% 29.5635%
+                  );
+                "
+                aria-label="4. aşama, GELİŞTİRME"
+                aria-controls="step-detail"
+                aria-pressed="false"
+              >
+                <svg
+                  class="nest-focus"
+                  viewBox="0 0 100 100"
+                  preserveAspectRatio="none"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <polygon
+                    points="44.2644,0.0000 94.2646,20.4365 100.0000,70.4365 55.7356,100.0000 5.7358,79.5635 0.0000,29.5635"
+                  />
+                </svg>
+              </button>
+              <i
+                class="nest-pin"
+                data-pin="3"
+                aria-hidden="true"
+                style="left: 61.5437%; top: 9.3481%"
+              ></i>
+              <button
+                type="button"
+                class="stage"
+                data-step="4"
+                id="asama-sunum"
+                style="
+                  --x: 65.3206%;
+                  --y: 40.3157%;
+                  --w: 29.1747%;
+                  --h: 36.6378%;
+                  --face: polygon(
+                    44.2644% 0%,
+                    94.2646% 20.4365%,
+                    100% 70.4365%,
+                    55.7356% 100%,
+                    5.7358% 79.5635%,
+                    0% 29.5635%
+                  );
+                "
+                aria-label="5. aşama, SUNUM"
+                aria-controls="step-detail"
+                aria-pressed="false"
+              >
+                <svg
+                  class="nest-focus"
+                  viewBox="0 0 100 100"
+                  preserveAspectRatio="none"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <polygon
+                    points="44.2644,0.0000 94.2646,20.4365 100.0000,70.4365 55.7356,100.0000 5.7358,79.5635 0.0000,29.5635"
+                  />
+                </svg>
+              </button>
+              <i
+                class="nest-pin"
+                data-pin="4"
+                aria-hidden="true"
+                style="left: 81.4393%; top: 69.5906%"
+              ></i>
+            </div>
+            <div class="nest-copy">
+              <i class="nest-terminal" aria-hidden="true"></i>
+              <div id="step-detail" class="nest-reading" aria-live="off" aria-atomic="true">
+                <article class="step-detail" data-panel="0">
+                  <h3>BAŞVURU</h3>
+                  <p>
+                    Hangi sorunu çözmek istediğini, çözümüne kimlerin ihtiyaç duyduğunu ve varsa
+                    ekibini dönemsel başvuru formunda anlat.
+                  </p>
+                  <a
+                    class="nest-action"
+                    href="https://forms.gle/CEditrhLWTi4bvMF7"
+                    target="_blank"
+                    rel="noopener"
+                    >BAŞVURU FORMUNU AÇ<svg
+                      class="ui-icon"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <use href="#icon-arrow-right" /></svg
+                  ></a>
+                </article>
+                <article class="step-detail" data-panel="1" hidden>
+                  <h3>İNCELEME</h3>
+                  <p>
+                    Ön incelemeden sonra fikrini jüriye sunarsın. Jüri fikrinin yenilikçi yönünü,
+                    uygulanabilirliğini ve ticari potansiyelini değerlendirir.
+                  </p>
+                  <a class="nest-action" href="#basvuru"
+                    >BAŞVURU KOŞULLARI<svg
+                      class="ui-icon"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <use href="#icon-arrow-right" /></svg
+                  ></a>
+                </article>
+                <article class="step-detail" data-panel="2" hidden>
+                  <h3>EĞİTİM</h3>
+                  <p>
+                    Yaklaşık bir ay süren temel eğitimlerde müşterinin ihtiyacını araştırır, hedef
+                    pazarını tanımlar ve iş modelini kurarsın.
+                  </p>
+                  <a class="nest-action" href="#ekip"
+                    >EĞİTMENLERLE TANIŞ<svg
+                      class="ui-icon"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <use href="#icon-arrow-right" /></svg
+                  ></a>
+                </article>
+                <article class="step-detail" data-panel="3" hidden>
+                  <h3>GELİŞTİRME</h3>
+                  <p>
+                    Yaklaşık beş ay boyunca prototipini geliştirir, denemelerin sonuçlarını
+                    mentorunla değerlendirirsin. Fiyatlandırma ve satış planın üzerinde çalışırsın.
+                  </p>
+                  <a class="nest-action" href="#merkez"
+                    >ÇALIŞMA ALANLARINI GÖR<svg
+                      class="ui-icon"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <use href="#icon-arrow-right" /></svg
+                  ></a>
+                </article>
+                <article class="step-detail" data-panel="4" hidden>
+                  <h3>SUNUM</h3>
+                  <p>
+                    İş planını yatırımcı sunumuna dönüştürürsün. Seçilen girişimler yatırımcılarla
+                    buluşur. Sonraki adım şirketleşme veya ikinci aşama kuluçka olabilir.
+                  </p>
+                  <a class="nest-action" href="#basvuru"
+                    >BAŞVURU REHBERİ<svg
+                      class="ui-icon"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <use href="#icon-arrow-right" /></svg
+                  ></a>
+                </article>
+              </div>
+              <button
+                class="nest-toggle"
+                type="button"
+                aria-label="Otomatik akış"
+                aria-pressed="false"
+                hidden
+              >
+                <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <use class="nest-pause" href="#icon-pause" />
+                  <use class="nest-play" href="#icon-play" /></svg
+                ><span>AKIŞI BAŞLAT</span>
+              </button>
+            </div>
+            <svg class="nest-leader" aria-hidden="true" focusable="false">
+              <path class="nest-line" />
+              <circle class="nest-origin" r="2.4" />
+              <circle class="nest-end" r="2.2" />
+            </svg>
+          </div>
+          <noscript
+            ><p>
+              Program aşamaları başvuru, inceleme, eğitim, geliştirme ve sunumdan oluşur.
+              <a href="#basvuru">Başvuru koşullarını incele.</a>
+            </p></noscript
+          >
+        </div>
+      </section>
+      <section id="merkez" class="arch-catalog exhibit" aria-labelledby="merkez-baslik">
+        <div class="wrap exhibit-wrap">
+          <header class="exhibit-heading">
+            <h2 id="merkez-baslik">ÇALIŞMA ALANLARI</h2>
+            <p>
+              Kapadokya Teknopark’ın ortak ofisini, toplantı ve eğitim salonlarını merkezde çekilmiş
+              altı fotoğrafla gez.
+            </p>
+          </header>
+          <div class="photo-edition">
+            <article id="alan-ofis" class="exhibit-page room-page" data-sheet>
+              <figure class="photo-mount">
+                <a
+                  href="assets/images/campus/merkez-ofis.webp"
+                  data-enlarge
+                  aria-label="Ortak ofis fotoğrafını tam boyutta aç"
+                  ><img
+                    src="assets/images/campus/merkez-ofis.webp"
+                    width="1480"
+                    height="1110"
+                    alt="Girişimciler ortak ofiste yan yana yerleştirilmiş masalarda çalışıyor."
+                    loading="lazy"
+                    decoding="async" /><span class="zoom-mark"
+                    ><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24">
+                      <use href="#icon-expand" /></svg></span
+                ></a>
+              </figure>
+              <div class="room-reading">
+                <p class="ex-context">Ortak çalışma alanı</p>
+                <h3>ORTAK OFİS</h3>
+                <p>
+                  Ekibinle çalışmak için ortak masalardan ve merkezin internet altyapısından
+                  yararlanabilirsin. Prototipini geliştirmek için atölye imkânları da var.
+                </p>
+                <a class="ex-link" href="#program">Programı incele</a>
+              </div>
+            </article>
+            <article id="alan-ofis-calisma" class="exhibit-page room-page" data-sheet>
+              <figure class="photo-mount">
+                <a
+                  href="assets/images/campus/mekan-ofis-calisma.webp"
+                  data-enlarge
+                  aria-label="Çalışma masası fotoğrafını tam boyutta aç"
+                  ><img
+                    src="assets/images/campus/mekan-ofis-calisma.webp"
+                    width="1276"
+                    height="1280"
+                    alt="Ortak ofiste bilgisayarının başında çalışan bir girişimci."
+                    loading="lazy"
+                    decoding="async" /><span class="zoom-mark"
+                    ><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24">
+                      <use href="#icon-expand" /></svg></span
+                ></a>
+              </figure>
+              <div class="room-reading">
+                <p class="ex-context">Ofiste çalışma</p>
+                <h3>ÇALIŞMA MASASI</h3>
+                <p>
+                  Ürün geliştirme sürecinde merkezde bir çalışma yerin olur. İş modelini kurarken
+                  eğitimlere katılabilir, mentorlarla görüşebilirsin.
+                </p>
+                <a class="ex-link" href="#ekip">Eğitim kadrosunu gör</a>
+              </div>
+            </article>
+            <article id="alan-toplanti" class="exhibit-page room-page" data-sheet>
+              <figure class="photo-mount">
+                <a
+                  href="assets/images/campus/merkez-toplanti.webp"
+                  data-enlarge
+                  aria-label="Ekip toplantısı fotoğrafını tam boyutta aç"
+                  ><img
+                    src="assets/images/campus/merkez-toplanti.webp"
+                    width="1480"
+                    height="986"
+                    alt="Merkezde bir ekibin uzun çalışma masasının çevresindeki toplantısı."
+                    loading="lazy"
+                    decoding="async" /><span class="zoom-mark"
+                    ><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24">
+                      <use href="#icon-expand" /></svg></span
+                ></a>
+              </figure>
+              <div class="room-reading">
+                <p class="ex-context">Ekip çalışması</p>
+                <h3>EKİP TOPLANTISI</h3>
+                <p>
+                  Proje ekibinle bir araya gelebilir, prototip denemelerinden çıkan sonuçları
+                  tartışabilirsin.
+                </p>
+                <a class="ex-link" href="#program">Programın aşamaları</a>
+              </div>
+            </article>
+            <article id="alan-salon" class="exhibit-page room-page" data-sheet>
+              <figure class="photo-mount">
+                <a
+                  href="assets/images/campus/mekan-projeksiyon.webp"
+                  data-enlarge
+                  aria-label="Toplantı salonu fotoğrafını tam boyutta aç"
+                  ><img
+                    src="assets/images/campus/mekan-projeksiyon.webp"
+                    width="1280"
+                    height="1280"
+                    alt="Projeksiyon perdesine bakan uzun toplantı masası ve sandalyeler."
+                    loading="lazy"
+                    decoding="async" /><span class="zoom-mark"
+                    ><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24">
+                      <use href="#icon-expand" /></svg></span
+                ></a>
+              </figure>
+              <div class="room-reading">
+                <p class="ex-context">Sunuma hazırlık</p>
+                <h3>TOPLANTI SALONU</h3>
+                <p>
+                  Toplantı salonunu proje görüşmeleri ve ekip sunumları için kullanabilirsin.
+                  Programın son aşamasında seçilen girişimler yatırımcılarla bir araya gelir.
+                </p>
+                <a class="ex-link" href="#program">Sunum aşamasını incele</a>
+              </div>
+            </article>
+            <article id="alan-seminer" class="exhibit-page room-page" data-sheet>
+              <figure class="photo-mount">
+                <a
+                  href="assets/images/campus/mekan-seminer.webp"
+                  data-enlarge
+                  aria-label="Seminer salonu fotoğrafını tam boyutta aç"
+                  ><img
+                    src="assets/images/campus/mekan-seminer.webp"
+                    width="1280"
+                    height="1280"
+                    alt="Merkezin seminer salonunda sıralanmış kırmızı sandalyeler."
+                    loading="lazy"
+                    decoding="async" /><span class="zoom-mark"
+                    ><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24">
+                      <use href="#icon-expand" /></svg></span
+                ></a>
+              </figure>
+              <div class="room-reading">
+                <p class="ex-context">Eğitim alanı</p>
+                <h3>SEMİNER SALONU</h3>
+                <p>
+                  Temel eğitimlerde iş fikrin, müşteri ihtiyacı ve iş modelin üzerinde çalışırsın.
+                  İleri eğitimlerde fiyatlandırma, satış ve iş planı da ele alınır.
+                </p>
+                <a class="ex-link" href="#ekip">Eğitmenlerle tanış</a>
+              </div>
+            </article>
+            <article id="alan-giris" class="exhibit-page room-page" data-sheet>
+              <figure class="photo-mount">
+                <a
+                  href="assets/images/campus/merkez-giris.webp"
+                  data-enlarge
+                  aria-label="Merkez girişi fotoğrafını tam boyutta aç"
+                  ><img
+                    src="assets/images/campus/merkez-giris.webp"
+                    width="1480"
+                    height="986"
+                    alt="Kapadokya Teknopark B Blok’ta CAPPIN2C tabelasının bulunduğu giriş kapısı."
+                    loading="lazy"
+                    decoding="async" /><span class="zoom-mark"
+                    ><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24">
+                      <use href="#icon-expand" /></svg></span
+                ></a>
+              </figure>
+              <div class="room-reading">
+                <p class="ex-context">B Blok, birinci kat</p>
+                <h3>MERKEZ GİRİŞİ</h3>
+                <p>
+                  Nevşehir Hacı Bektaş Veli Üniversitesi kampüsünde, Kapadokya Teknopark B Blok’un
+                  birinci katındayız.
+                </p>
+                <a class="ex-link" href="#iletisim">Konum ve yol tarifi</a>
+              </div>
+            </article>
+            <div class="exhibit-turn" hidden>
+              <button type="button" data-prev aria-label="Önceki fotoğraf">
+                <svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-previous" />
+                </svg></button
+              ><span data-count>1 / 6</span
+              ><button type="button" data-next aria-label="Sonraki fotoğraf">
+                <svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-next" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <nav class="ex-filmstrip" aria-label="Altı mekân fotoğrafı" data-selectors>
+            <a id="sec-alan-ofis" href="#alan-ofis" data-pick
+              ><span class="ex-thumb"
+                ><img
+                  src="assets/images/campus/merkez-ofis-kucuk.webp"
+                  width="200"
+                  height="150"
+                  alt=""
+                  loading="lazy"
+                  decoding="async" /></span
+              ><span>Ortak ofis</span></a
+            ><a id="sec-alan-ofis-calisma" href="#alan-ofis-calisma" data-pick
+              ><span class="ex-thumb"
+                ><img
+                  src="assets/images/campus/mekan-ofis-calisma-kucuk.webp"
+                  width="150"
+                  height="150"
+                  alt=""
+                  loading="lazy"
+                  decoding="async" /></span
+              ><span>Çalışma masası</span></a
+            ><a id="sec-alan-toplanti" href="#alan-toplanti" data-pick
+              ><span class="ex-thumb"
+                ><img
+                  src="assets/images/campus/merkez-toplanti-kucuk.webp"
+                  width="225"
+                  height="150"
+                  alt=""
+                  loading="lazy"
+                  decoding="async" /></span
+              ><span>Ekip toplantısı</span></a
+            ><a id="sec-alan-salon" href="#alan-salon" data-pick
+              ><span class="ex-thumb"
+                ><img
+                  src="assets/images/campus/mekan-projeksiyon-kucuk.webp"
+                  width="150"
+                  height="150"
+                  alt=""
+                  loading="lazy"
+                  decoding="async" /></span
+              ><span>Toplantı salonu</span></a
+            ><a id="sec-alan-seminer" href="#alan-seminer" data-pick
+              ><span class="ex-thumb"
+                ><img
+                  src="assets/images/campus/mekan-seminer-kucuk.webp"
+                  width="150"
+                  height="150"
+                  alt=""
+                  loading="lazy"
+                  decoding="async" /></span
+              ><span>Seminer salonu</span></a
+            ><a id="sec-alan-giris" href="#alan-giris" data-pick
+              ><span class="ex-thumb"
+                ><img
+                  src="assets/images/campus/merkez-giris-kucuk.webp"
+                  width="225"
+                  height="150"
+                  alt=""
+                  loading="lazy"
+                  decoding="async" /></span
+              ><span>Merkez girişi</span></a
+            >
+          </nav>
+        </div>
+      </section>
+      <dialog class="ex-photo-dialog" aria-label="Merkez fotoğrafı">
+        <div class="ex-dialog-bar">
+          <span data-frame-name></span
+          ><button type="button" aria-label="Fotoğrafı kapat" autofocus>
+            <svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24">
+              <use href="#icon-close" />
+            </svg>
+          </button>
+        </div>
+        <div data-large-photo></div>
+      </dialog>
+      <section id="ekip" class="people-edition exhibit" aria-labelledby="faculty-title">
+        <div class="wrap exhibit-wrap">
+          <header class="exhibit-heading">
+            <h2 id="faculty-title">EĞİTMENLER VE MENTORLAR</h2>
+            <p>
+              İş fikrini geliştirirken birlikte çalışacağın isimler. Portrelerini ve çalışma
+              alanlarını incelemek için listeden birini seç.
+            </p>
+          </header>
+          <div class="people-spread">
+            <div class="mobile-directory">
+              <label for="profil-secimi">Profil seç</label
+              ><select id="profil-secimi">
+                <optgroup label="Eğitmenler">
+                  <option value="profil-murat">Murat Özanlar</option>
+                  <option value="profil-emre">Emre Arslan</option>
+                  <option value="profil-harun">Harun Karakoç</option>
+                </optgroup>
+                <optgroup label="Mentorlar">
+                  <option value="profil-yasin">Yasin Bıkmazer</option>
+                  <option value="profil-fatih">Fatih Durmaz</option>
+                  <option value="profil-aykut">Aykut Kartal</option>
+                  <option value="profil-pakize">Pakize Yeşiltaş</option>
+                </optgroup>
+              </select>
+            </div>
+            <nav class="person-list" aria-label="Ekip dizini" data-selectors>
+              <div class="index-band">
+                <h3>EĞİTMENLER</h3>
+                <a href="#profil-murat" id="sec-profil-murat" data-pick
+                  ><span>Murat Özanlar</span
+                  ><span class="ex-select-mark" aria-hidden="true"></span></a
+                ><a href="#profil-emre" id="sec-profil-emre" data-pick
+                  ><span>Emre Arslan</span
+                  ><span class="ex-select-mark" aria-hidden="true"></span></a
+                ><a href="#profil-harun" id="sec-profil-harun" data-pick
+                  ><span>Harun Karakoç</span><span class="ex-select-mark" aria-hidden="true"></span
+                ></a>
+              </div>
+              <div class="index-band">
+                <h3>MENTORLAR</h3>
+                <a href="#profil-yasin" id="sec-profil-yasin" data-pick
+                  ><span>Yasin Bıkmazer</span
+                  ><span class="ex-select-mark" aria-hidden="true"></span></a
+                ><a href="#profil-fatih" id="sec-profil-fatih" data-pick
+                  ><span>Fatih Durmaz</span
+                  ><span class="ex-select-mark" aria-hidden="true"></span></a
+                ><a href="#profil-aykut" id="sec-profil-aykut" data-pick
+                  ><span>Aykut Kartal</span
+                  ><span class="ex-select-mark" aria-hidden="true"></span></a
+                ><a href="#profil-pakize" id="sec-profil-pakize" data-pick
+                  ><span>Pakize Yeşiltaş</span
+                  ><span class="ex-select-mark" aria-hidden="true"></span
+                ></a>
+              </div>
+            </nav>
+            <div class="person-editions">
+              <article class="exhibit-page person-page" id="profil-murat" data-sheet>
+                <div class="person-portrait">
+                  <img
+                    src="assets/images/team/murat.webp"
+                    width="200"
+                    height="200"
+                    alt="Murat Özanlar"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="person-reading">
+                  <p class="ex-context">Eğitmen</p>
+                  <h3>MURAT ÖZANLAR</h3>
+                  <p class="cv-role">Key Of Change</p>
+                  <p class="cv-bio">
+                    Key Of Change’in kurucusu. Girişimcilik eğitimlerinde fikir üretme yöntemlerini
+                    ve bir iş fikrini nasıl doğrulayabileceğini ele alıyor.
+                  </p>
+                  <a
+                    class="ex-link"
+                    href="https://www.linkedin.com/in/mozanlar/"
+                    aria-label="Murat Özanlar, LinkedIn profili"
+                    target="_blank"
+                    rel="noopener"
+                    >LinkedIn profili</a
+                  >
+                </div>
+              </article>
+              <article class="exhibit-page person-page" id="profil-emre" data-sheet>
+                <div class="person-portrait">
+                  <img
+                    src="assets/images/team/emre.webp"
+                    width="270"
+                    height="270"
+                    alt="Emre Arslan"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="person-reading">
+                  <p class="ex-context">Eğitmen</p>
+                  <h3>EMRE ARSLAN</h3>
+                  <p class="cv-role">Girişimcilik projeleri uzmanı</p>
+                  <p class="cv-bio">
+                    CAPPIN2C’nin eğitim kadrosunda girişimcilik projeleri uzmanı olarak yer alıyor.
+                    Programın temel eğitimleri iş fikrini tanımlama ve bir iş modeli kurma sürecini
+                    kapsıyor.
+                  </p>
+                  <a
+                    class="ex-link"
+                    href="https://www.linkedin.com/in/emrearslann/"
+                    aria-label="Emre Arslan, LinkedIn profili"
+                    target="_blank"
+                    rel="noopener"
+                    >LinkedIn profili</a
+                  >
+                </div>
+              </article>
+              <article class="exhibit-page person-page" id="profil-harun" data-sheet>
+                <div class="person-portrait">
+                  <img
+                    src="assets/images/team/harun.webp"
+                    width="700"
+                    height="700"
+                    alt="Harun Karakoç"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="person-reading">
+                  <p class="ex-context">Eğitmen</p>
+                  <h3>HARUN KARAKOÇ</h3>
+                  <p class="cv-role">Kuluçka yöneticisi</p>
+                  <p class="cv-bio">
+                    Kuluçka merkezi yönetimi deneyimini girişimcilik eğitimlerine taşıyor. Verdiği
+                    eğitimler arasında iş fikri üretme ve fikri doğrulama yer alıyor.
+                  </p>
+                  <a
+                    class="ex-link"
+                    href="https://www.linkedin.com/in/harunkarakoc/"
+                    aria-label="Harun Karakoç, LinkedIn profili"
+                    target="_blank"
+                    rel="noopener"
+                    >LinkedIn profili</a
+                  >
+                </div>
+              </article>
+              <article class="exhibit-page person-page" id="profil-yasin" data-sheet>
+                <div class="person-portrait">
+                  <img
+                    src="assets/images/team/yasin.webp"
+                    width="700"
+                    height="700"
+                    alt="Yasin Bıkmazer"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="person-reading">
+                  <p class="ex-context">Mentor</p>
+                  <h3>YASİN BIKMAZER</h3>
+                  <p class="cv-role">Nissa Yazılım</p>
+                  <p class="cv-bio">
+                    Nissa Yazılım’dan CAPPIN2C mentor ağına katılıyor. Kuluçka boyunca girişimciler,
+                    ürün geliştirme sürecindeki sorularını mentorlarla ele alabiliyor.
+                  </p>
+                  <a
+                    class="ex-link"
+                    href="https://www.linkedin.com/in/yasinbikmazer/"
+                    aria-label="Yasin Bıkmazer, LinkedIn profili"
+                    target="_blank"
+                    rel="noopener"
+                    >LinkedIn profili</a
+                  >
+                </div>
+              </article>
+              <article class="exhibit-page person-page" id="profil-fatih" data-sheet>
+                <div class="person-portrait">
+                  <img
+                    src="assets/images/team/fatih.webp"
+                    width="700"
+                    height="700"
+                    alt="Fatih Durmaz"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="person-reading">
+                  <p class="ex-context">Mentor</p>
+                  <h3>FATİH DURMAZ</h3>
+                  <p class="cv-role">Kodgem Teknoloji</p>
+                  <p class="cv-bio">
+                    Bilgisayar mühendisi. Kodgem’de duruş takibi için giyilebilir bir cihaz
+                    geliştirdi. Teknolojik bir ürünün fikir aşamasından pazara taşınması üzerine
+                    deneyimi var.
+                  </p>
+                  <a
+                    class="ex-link"
+                    href="https://www.linkedin.com/in/fatih-durmaz-a3996888/"
+                    aria-label="Fatih Durmaz, LinkedIn profili"
+                    target="_blank"
+                    rel="noopener"
+                    >LinkedIn profili</a
+                  >
+                </div>
+              </article>
+              <article class="exhibit-page person-page" id="profil-aykut" data-sheet>
+                <div class="person-portrait">
+                  <img
+                    src="assets/images/team/aykut.webp"
+                    width="700"
+                    height="700"
+                    alt="Aykut Kartal"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="person-reading">
+                  <p class="ex-context">Mentor</p>
+                  <h3>AYKUT KARTAL</h3>
+                  <p class="cv-role">PANU Teknoloji</p>
+                  <p class="cv-bio">
+                    Kapadokya Teknopark’ta yazılım alanında faaliyet gösteren PANU Teknoloji’yi
+                    temsil ediyor. CAPPIN2C’de girişimcilere mentorluk veren isimler arasında.
+                  </p>
+                  <a
+                    class="ex-link"
+                    href="https://www.linkedin.com/in/aykut-kartal-5421284a/"
+                    aria-label="Aykut Kartal, LinkedIn profili"
+                    target="_blank"
+                    rel="noopener"
+                    >LinkedIn profili</a
+                  >
+                </div>
+              </article>
+              <article class="exhibit-page person-page" id="profil-pakize" data-sheet>
+                <div class="person-portrait">
+                  <img
+                    src="assets/images/team/pakize.webp"
+                    width="232"
+                    height="232"
+                    alt="Pakize Yeşiltaş"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="person-reading">
+                  <p class="ex-context">Mentor</p>
+                  <h3>PAKİZE YEŞİLTAŞ</h3>
+                  <p class="cv-role">Patent uzmanı</p>
+                  <p class="cv-bio">
+                    Kapadokya Teknopark Teknoloji Transfer Ofisi bünyesinde fikrî ve sınai mülkiyet
+                    hakları üzerine çalışıyor. CAPPIN2C’nin mentor kadrosunda patent uzmanı olarak
+                    yer alıyor.
+                  </p>
+                  <a
+                    class="ex-link"
+                    href="https://www.linkedin.com/in/pakize-ye%C5%9Filta%C5%9F-rttp-candidate-5446a8177/"
+                    aria-label="Pakize Yeşiltaş, LinkedIn profili"
+                    target="_blank"
+                    rel="noopener"
+                    >LinkedIn profili</a
+                  >
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="basvuru" class="admissions" aria-labelledby="admission-heading">
+        <div class="admissions-backdrop" aria-hidden="true">
+          <img
+            class="admissions-image is-current"
+            src="assets/images/admission/basvuru-1.webp"
+            width="1440"
+            height="960"
+            alt=""
+            loading="lazy"
+            decoding="async"
+          />
+          <img
+            class="admissions-image"
+            src="assets/images/admission/basvuru-2.webp"
+            width="1440"
+            height="960"
+            alt=""
+            loading="lazy"
+            decoding="async"
+          />
+          <img
+            class="admissions-image"
+            src="assets/images/admission/basvuru-3.webp"
+            width="1440"
+            height="960"
+            alt=""
+            loading="lazy"
+            decoding="async"
+          />
+          <img
+            class="admissions-image"
+            src="assets/images/admission/basvuru-4.webp"
+            width="1440"
+            height="960"
+            alt=""
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="wrap admissions-content">
+          <header class="admissions-intro">
+            <h2 id="admission-heading">KULUÇKAYA<br /><strong>BAŞVUR.</strong></h2>
+            <p>
+              Çözmek istediğin sorunu, kimlerin bu sorunla karşılaştığını ve fikrini nasıl
+              deneyeceğini anlat.
+            </p>
+            <a
+              href="https://forms.gle/CEditrhLWTi4bvMF7"
+              class="admission-action admissions-action"
+              target="_blank"
+              rel="noopener"
+              >Başvuru formunu aç<svg aria-hidden="true" viewBox="0 0 24 24">
+                <use href="#icon-arrow-out" width="24" height="24" /></svg
+            ></a>
+            <p class="admissions-period">Başvurular dönemsel olarak alınır.</p>
+            <button
+              type="button"
+              class="admissions-play"
+              aria-label="Arka plan fotoğraflarını otomatik değiştir"
+              aria-pressed="false"
+              hidden
+            >
+              <svg
+                class="ui-icon admissions-playing"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <use href="#icon-pause" />
+              </svg>
+              <svg
+                class="ui-icon admissions-paused"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <use href="#icon-play" />
+              </svg>
+            </button>
+          </header>
+          <div class="admissions-guide">
+            <section class="admissions-faq" aria-labelledby="admissions-questions">
+              <h3 id="admissions-questions">BAŞVURU KOŞULLARI</h3>
+              <details open>
+                <summary>Kimler başvurabilir?</summary>
+                <p>
+                  15 yaşından büyük, kendine ait teknoloji tabanlı bir iş fikri olan girişimciler
+                  başvurabilir. Yabancı uyruklu adaylar da katılabilir. 18 yaşından küçük adaylardan
+                  ebeveyn onayı istenir.
+                </p>
+              </details>
+              <details>
+                <summary>Formda ne anlatmalıyım?</summary>
+                <p>
+                  Fikrinin kimin için hangi sorunu çözdüğünü açıkla. Çözümünü benzerlerinden ayıran
+                  yönü ve onu nasıl deneyeceğini yaz. Bir ekiple çalışıyorsan ekibin deneyimini de
+                  paylaş.
+                </p>
+              </details>
+              <details>
+                <summary>Programa katılım ücretli mi?</summary>
+                <p>Eğitim, mentorluk, koçluk, ortak ofis ve yatırım ağlarına erişim ücretsizdir.</p>
+              </details>
+              <details>
+                <summary>Uzaktan katılabilir miyim?</summary>
+                <p>
+                  Programa çevrimiçi katılabilirsin. Nevşehir’deysen ortak ofisi, atölyeyi ve
+                  toplantı alanını da kullanabilirsin.
+                </p>
+              </details>
+              <details>
+                <summary>Bir sonraki başvuru ne zaman?</summary>
+                <p>
+                  Merkez dönemsel olarak girişimci kabul eder. Güncel durumu
+                  <a href="https://forms.gle/CEditrhLWTi4bvMF7" target="_blank" rel="noopener"
+                    >başvuru formundan</a
+                  >
+                  kontrol edebilir veya <a href="#iletisim">merkeze ulaşabilirsin</a>.
+                </p>
+              </details>
+            </section>
+            <aside class="admissions-prep" aria-labelledby="admissions-resources">
+              <h3 id="admissions-resources">BAŞVURMADAN ÖNCE</h3>
+              <p>
+                Fikrini değerlendirmek ve bölgedeki ihtiyaçları araştırmak için bu iki kaynağı
+                kullanabilirsin.
+              </p>
+              <a
+                href="https://survey.checkyouridea.com/survey/tr_kapadokyateknopark/1"
+                target="_blank"
+                rel="noopener"
+                >İş fikrinin olgunluğunu ölç<svg aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-arrow-out" width="24" height="24" /></svg
+              ></a>
+              <a
+                href="https://kapadokyateknopark.com.tr/index.php/bolgesel-rapor-veri-tabani/"
+                target="_blank"
+                rel="noopener"
+                >Bölgesel raporları incele<svg aria-hidden="true" viewBox="0 0 24 24">
+                  <use href="#icon-arrow-out" width="24" height="24" /></svg
+              ></a>
+            </aside>
+          </div>
+        </div>
+      </section>
+      <section id="iletisim" class="contact" aria-labelledby="iletisim-baslik">
+        <div class="wrap contact-wrap">
+          <div class="contact-information">
+            <h2 id="iletisim-baslik">MERKEZE ULAŞ.</h2>
+            <address>
+              <strong>Kapadokya Teknopark</strong>
+              Nevşehir Hacı Bektaş Veli Üniversitesi Kampüsü<br />
+              B Blok, 1. Kat, 2000 Evler Mahallesi<br />
+              Merkez / Nevşehir
+            </address>
+            <a
+              class="contact-route"
+              href="https://www.google.com/maps/dir/?api=1&amp;destination=38.676840%2C34.744599"
+              target="_blank"
+              rel="noopener"
+              ><span>Yol tarifi al</span
+              ><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <use href="#icon-arrow-out" /></svg
+            ></a>
+            <div class="contact-channels">
+              <a href="tel:+903842150214"><span>Telefon</span><strong>0 384 215 02 14</strong></a>
+              <a href="mailto:info@kapadokyateknopark.com.tr"
+                ><span>E-posta</span><strong>info@kapadokyateknopark.com.tr</strong></a
+              >
+            </div>
+          </div>
+          <figure class="campus-map" aria-labelledby="kampus-altbaslik">
+            <div
+              class="campus-map-window map"
+              role="region"
+              tabindex="0"
+              aria-label="Nevşehir kampüs planı. Artı ve eksi tuşlarıyla yakınlaştırabilir, ok tuşlarıyla kaydırabilirsiniz."
+            >
+              <picture class="map-art">
+                <source
+                  media="(max-width: 620px)"
+                  srcset="assets/images/map/kampus-plan-mobil.svg"
+                />
+                <img
+                  src="assets/images/map/kampus-plan.svg"
+                  width="842"
+                  height="475"
+                  draggable="false"
+                  loading="lazy"
+                  alt="Kapadokya Teknopark’ın taralı gösterildiği kampüs planı. Hoca Ahmet Yesevi Kütüphanesi binanın batısında, Turizm Fakültesi güneydoğusundadır."
+                />
+              </picture>
+              <svg class="campus-map-north" viewBox="0 0 23 42" aria-label="Kuzey" role="img">
+                <path d="M11.5 14 15 27l-3.5-3-3.5 3Z" fill="#424c42" />
+                <path d="M11.5 24v11" fill="none" stroke="#424c42" stroke-width="1.2" />
+                <path d="M9 3v7m5-7-5 3.5 5 3.5" fill="none" stroke="#424c42" stroke-width="1.25" />
+              </svg>
+            </div>
+            <figcaption>
+              <div class="campus-map-title">
+                <strong id="kampus-altbaslik">Nevşehir kampüs planı</strong
+                ><span>38.67684° K / 34.74460° D</span>
+              </div>
+              <div class="campus-map-tools" role="group" aria-label="Plan denetimleri">
+                <button
+                  type="button"
+                  data-zoom="out"
+                  aria-label="Haritayı uzaklaştır"
+                  title="Uzaklaştır"
+                  disabled
+                >
+                  <svg class="ui-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                    <use href="#icon-minus" />
+                  </svg>
+                </button>
+                <output class="campus-map-ratio" aria-hidden="true">%100</output>
+                <button
+                  type="button"
+                  data-zoom="in"
+                  aria-label="Haritayı yakınlaştır"
+                  title="Yakınlaştır"
+                >
+                  <svg class="ui-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                    <use href="#icon-plus" />
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  class="campus-map-reset"
+                  data-zoom="reset"
+                  aria-label="Haritayı ortala"
+                  title="Ortala"
+                >
+                  <svg class="ui-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                    <use href="#icon-center" />
+                  </svg>
+                </button>
+              </div>
+              <div class="campus-map-credit">
+                <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener"
+                  >© OpenStreetMap</a
+                ><a
+                  href="https://www.openstreetmap.org/?mlat=38.676840&amp;mlon=34.744599#map=17/38.676840/34.744599"
+                  target="_blank"
+                  rel="noopener"
+                  >Haritada aç</a
+                >
+              </div>
+              <span id="zoom-status" class="sr" aria-live="polite"></span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" aria-label="Site alt bilgisi">
+      <div class="wrap site-footer-wrap">
+        <div class="site-footer-signature">
+          <a href="#ust" aria-label="CAPPIN2C ana sayfa"
+            ><img
+              src="assets/brand/cappin2c-beyaz.png"
+              width="399"
+              height="97"
+              loading="lazy"
+              alt="CAPPIN2C"
+          /></a>
+          <p>Kapadokya Uluslararası<br />Kuluçka Merkezi</p>
+        </div>
+        <nav class="site-footer-nav" aria-label="Merkez bağlantıları">
+          <a href="#merkez">Çalışma alanları</a>
+          <a href="#program">Kuluçka programı</a>
+          <a href="#ekip">Eğitmenler ve mentorlar</a>
+        </nav>
+        <nav class="site-footer-nav" aria-label="Girişimciler için bağlantılar">
+          <a class="site-footer-apply" href="#basvuru"
+            >Başvuru rehberi
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <use href="#icon-arrow-right" /></svg
+          ></a>
+          <a href="https://cappin2c.com/yarisma/">İş fikri yarışması</a>
+          <a href="https://cappin2c.com/eski-duyurular/">Duyuru arşivi</a>
+        </nav>
+        <a class="site-footer-up" href="#ust" aria-label="Sayfa başına dön" title="Sayfa başına dön"
+          ><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <use href="#icon-arrow-up" /></svg
+        ></a>
+      </div>
+    </footer>
+  </body>
+</html>
